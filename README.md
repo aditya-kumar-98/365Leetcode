@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0062-unique-paths) |
@@ -265,4 +266,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0042-trapping-rain-water) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
