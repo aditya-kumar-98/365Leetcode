@@ -8,13 +8,11 @@ public:
         vector<int>ans(n);
         while(i <= j){
             if(nums[i] * nums[i] > nums[j] * nums[j]){
-                ans[k] = nums[i] * nums[i];
+                ans[k--] = nums[i] * nums[i];
                 i++;
-                k--;
             }else{
-                ans[k] = nums[j] * nums[j];
+                ans[k--] = nums[j] * nums[j];
                 j--;
-                k--;
             }
         }
         return ans;
