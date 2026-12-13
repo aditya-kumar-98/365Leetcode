@@ -1,18 +1,17 @@
 class Solution {
 public:
     vector<int> smallerNumbersThanCurrent(vector<int>& nums) {
-        map<int,vector<int>> hp;
-        for(int i = 0 ; i < nums.size() ; i++){
-            hp[nums[i]].push_back(i);
-        }
-        vector<int>ans(nums.size());
+        int n = nums.size();
+        vector<int> ans;
         int cnt = 0;
-
-        for(auto &i : hp){
-            for(auto j : i.second){
-                ans[j] = cnt;
+        for(int i = 0 ; i < n ; i++){
+            for(int j = 0 ; j < n ; j++){
+                if(nums[i] > nums[j]){
+                    cnt++;
+                }
             }
-            cnt += i.second.size();
+            ans.push_back(cnt);
+            cnt = 0;
         }
         return ans;
     }
