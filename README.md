@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0735-asteroid-collision) |
+| [0910-smallest-range-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0910-smallest-range-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/aditya-kumar-98/365Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0264-ugly-number-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0564-find-the-closest-palindrome](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0564-find-the-closest-palindrome) |
+| [0910-smallest-range-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0910-smallest-range-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/aditya-kumar-98/365Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1390-four-divisors](https://github.com/aditya-kumar-98/365Leetcode/tree/master/1390-four-divisors) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aditya-kumar-98/365Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0645-set-mismatch](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0645-set-mismatch) |
+| [0910-smallest-range-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0910-smallest-range-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aditya-kumar-98/365Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1657-determine-if-two-strings-are-close](https://github.com/aditya-kumar-98/365Leetcode/tree/master/1657-determine-if-two-strings-are-close) |
@@ -152,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0455-assign-cookies](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0605-can-place-flowers) |
+| [0910-smallest-range-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0910-smallest-range-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aditya-kumar-98/365Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aditya-kumar-98/365Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
