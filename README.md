@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0045-jump-game-ii) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aditya-kumar-98/365Leetcode/tree/master/0088-merge-sorted-array) |
